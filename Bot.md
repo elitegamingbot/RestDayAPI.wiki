@@ -500,8 +500,6 @@ Description:
    Example Usage:
    ```
    bot=Bot()
-
-   --first example
    match=nil
    if bot:imageExists("image.png","[Bot]",true) then
     match=bot:getLastMatch()
