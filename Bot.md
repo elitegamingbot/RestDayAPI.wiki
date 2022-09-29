@@ -10,8 +10,8 @@
 [rightClick(location)](#rightclicklocation)  
 [rightClick(region)](#rightclickregion)  
 [rightClick(match)](#rightclickmatch)  
-rightClick(location,msWait)  
-rightClickLastMatch()  
+[rightClick(location,msWait)](#rightclicklocationmswait)  
+[rightClickLastMatch()](#rightclicklastmatch)  
 mouseUp(button)  
 mouseDown(button)  
 mouseMove(location)  
@@ -159,4 +159,37 @@ Description:
    match=Match(255,344,125,65) --x,y,w,h
    bot=Bot()
    bot:rightClick(match)
+   ```
+### `rightClick(location,msWait)`
+Description:  
+right click at a given x,y coordinates of the location object then wait according to the given milliseconds wait
+
+   Parameter:  
+   location -a `Location` object  
+   msWait -a number use for waiting after clicking the location e.g. 1000 for 1 second  
+  
+   Example Usage:
+   ```
+   location=Location(250,250)
+   bot=Bot()
+   bot:rightClick(location,2500) -- after right clicking waits for 2.5 seconds
+   ```
+### `rightClickLastMatch()`
+  Description:  
+  right click the last match object created after detecting image on the screen using any imageExists function
+  
+   Example Usage:
+   ```
+   bot=Bot()
+
+   --first example
+   if bot:imageExists("image.png","[Bot]",true) then
+    bot:rightClickLastMatch()
+   end
+
+   --second example
+   region=Region(25,25,50,75)
+   if bot:imageExists(region."image.png","[Bot]",true) then
+     bot:rightClickLastMatch()
+   end
    ```
