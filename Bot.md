@@ -20,8 +20,8 @@
 [type(keyCode)](#typekeycode)  
 [keyDown(keyCode)](#keydownkeycode)  
 [keyUp(keyCode)](#keyupkeycode)  
-keyDown(letter)  
-keyUp(letter)  
+[keyDown(letter)](#keydownletter)  
+[keyUp(letter)](#keyupletter)   
 getScreenCenter()  
 sleep()  
 sleep(ms)  
@@ -317,4 +317,32 @@ Description:
    --release CONTROL+S
    bot:keyUp(Key.VK_CONTROL)
    bot:keyUp(Key.VK_S)
+   ```
+### `keyDown(letter)`
+Description:  
+  press and hold the letter specified([a-z])
+  
+   Parameter:  
+   letter - one letter e.g. 'a' or 'b'
+   Example Usage:
+   ```
+   bot=Bot()
+   bot:keyDown("a")
+   bot:keyUp("a")
+   bot:keyDown("b")
+   bot:keyUp("b")
+   ```
+### `keyUp(letter)`
+Description:  
+  release the letter specified([a-z])
+  
+   Parameter:  
+   letter - one letter e.g. 'a' or 'b'
+   Example Usage:
+   ```
+   bot=Bot()
+   bot:keyDown("a")
+   bot:keyUp("a")
+   bot:keyDown("b")
+   bot:keyUp("b")
    ```
