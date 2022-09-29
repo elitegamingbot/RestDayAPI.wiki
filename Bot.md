@@ -24,9 +24,9 @@
 [keyUp(letter)](#keyupletter)   
 [getScreenCenter()](#getscreencenter)  
 [sleep()](#sleep)  
-sleep(ms)  
-imageExists(imageName,currentFunction,isTextLog)  
-imageExists(imageName,currentFunction,isTextLogs,comparePercentage)  
+[sleep(ms)](#sleepms)  
+[imageExists(imageName,currentFunction,isTextLog)](#imageexistsimagenamecurrentfunctionistextlog)  
+[imageExists(imageName,currentFunction,isTextLogs,comparePercentage)](#imageexistsimagenamecurrentfunctionistextlogscomparepercentage)  
 imageExists(region,imageName,currentFunction,isTextLog)  
 imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)  
 getLastMatch()  
@@ -258,6 +258,7 @@ Description:
    Parameter:  
    letters - the letters you want to type e.g. "I am handsome"
    msWaitEachLetter - a number use for waiting for each letters
+  
    Example Usage:
    ```
    function slowTyping(textToType)
@@ -273,6 +274,7 @@ Description:
   
    Parameter:  
    keyCode - any of the Key class virtual key e.g. Key.VK_W  
+  
    Example Usage:
    ```
    broFrKeys={Key.VK_I,Key.VK_SPACE,Key.VK_A,Key.VK_M,Key.VK_SPACE,Key.VK_H,Key.VK_A,  
@@ -288,6 +290,7 @@ Description:
   
    Parameter:  
    keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL  
+  
    Example Usage:
    ```
    --simulate CONTROL+S key
@@ -306,6 +309,7 @@ Description:
   
    Parameter:  
    keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL  
+  
    Example Usage:
    ```
    --simulate CONTROL+S key
@@ -324,6 +328,7 @@ Description:
   
    Parameter:  
    letter - one letter e.g. 'a' or 'b'  
+  
    Example Usage:
    ```
    bot=Bot()
@@ -338,6 +343,7 @@ Description:
   
    Parameter:  
    letter - one letter e.g. 'a' or 'b'  
+  
    Example Usage:
    ```
    bot=Bot()
@@ -369,4 +375,59 @@ Description:
    bot:click(screenCenter)
    bot:sleep()
    bot:type("I'm handsome me boy its true")
+   ```
+### `sleep(ms)`
+Description:  
+  wait for a certain milliseconds given by the parameter
+  
+   Parameter:  
+   ms-milliseconds to wait  
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   screenCenter=bot:getScreenCenter()
+   bot:click(screenCenter)
+   bot:sleep(500) --500ms or 0.5 second
+   bot:type("I'm handsome me boy its true")
+   ```
+### `imageExists(imageName,currentFunction,isTextLog)`
+Description:  
+  detect image on the whole screen and returns true if found or false if image is not found on the whole screen
+  
+   Parameter:  
+   imageName - the name of the image with the .png extension e.g. "number9.png"  
+   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
+   Returns:  
+   true if the image is found, false otherwise
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   if bot:imageExists("number9.png","[Calculator Bot]",true) do
+     bot:clickLastMatch()
+   end
+   ```
+### `imageExists(imageName,currentFunction,isTextLogs,comparePercentage)`
+Description:  
+  detect image on the whole screen with certain compare percentage(e.g. 0.7). Comparing images on the screen returns a value of 0-1(e.g. 0.8,the algorithm is 80% sure the image exists on the screen) when the return value  is greater than the compare percentage the function returns true  
+  
+   Parameter:  
+   imageName - the name of the image with the .png extension e.g. "number9.png"  
+   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+   comparePercentage - use against the percentage return after the algorithm compared the image. The value of this parameter can be 0.1 to 1.0
+   
+Returns:  
+   true if the image is found, false otherwise
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   --make sure the algorithm is 91% sure the image exists default is 70% without comparePercentage parameter  
+   if bot:imageExists("number9.png","[Calculator Bot]",true,0.9) do 
+     bot:clickLastMatch()
+   end
    ```
