@@ -7,9 +7,9 @@
 [click(match)](#clickmatch)  
 [click(location,msWait)](#clicklocationmswait)  
 [clickLastMatch()](#clicklastmatch)  
-rightClick(location)  
-rightClick(region)  
-rightClick(match)  
+[rightClick(location)](#rightclicklocation)  
+[rightClick(region)](#rightclickregion)  
+[rightClick(match)](#rightclickmatch)  
 rightClick(location,msWait)  
 rightClickLastMatch()  
 mouseUp(button)  
@@ -97,9 +97,9 @@ click left mouse at a given x,y coordinates of the location object then wait acc
   
    Example Usage:
    ```
-   match=Match(250,250,20,15) --x,y,w,h
+   location=Location(250,250)
    bot=Bot()
-   bot:click(match)
+   bot:click(location,2500) -- after clicking waits for 2.5 seconds
    ```
  
 ### `clickLastMatch()`
@@ -120,4 +120,43 @@ click left mouse at a given x,y coordinates of the location object then wait acc
    if bot:imageExists(region."image.png","[Bot]",true) then
      bot:clickLastMatch()
    end
+   ```
+### `rightClick(location)`
+Description:  
+  right click at a given x,y coordinates of the location object  
+  
+   Parameter:  
+   location - a `Location` object
+   
+   Example Usage:
+   ```
+   location=Location(725,875)
+   bot=Bot()
+   bot:rightClick(location)
+   ```
+### `rightClick(region)`
+Description:  
+  right click at a given x,y coordinates of the region object  
+  
+   Parameter:  
+   region - a `Region` object
+   
+   Example Usage:
+   ```
+   region=Region(255,344,125,65) --x,y,w,h
+   bot=Bot()
+   bot:rightClick(region)
+   ```
+### `rightClick(match)`
+Description:  
+  right click at a given x,y coordinates of the match object  
+  
+   Parameter:  
+   match - a `Match` object
+   
+   Example Usage:
+   ```
+   match=Match(255,344,125,65) --x,y,w,h
+   bot=Bot()
+   bot:rightClick(match)
    ```
