@@ -29,7 +29,7 @@
 [imageExists(imageName,currentFunction,isTextLogs,comparePercentage)](#imageexistsimagenamecurrentfunctionistextlogscomparepercentage)  
 [imageExists(region,imageName,currentFunction,isTextLog)](#imageexistsregionimagenamecurrentfunctionistextlog)    
 [imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)](#imageexistsregionimagenamecurrentfunctionistextlogcomparepercentage)  
-getLastMatch()  
+[getLastMatch()](#getlastmatch)    
 findAll(region,imageName)  
 getLastFind(i)  
 setImagePath(path)  
@@ -489,5 +489,26 @@ Returns:
    --make sure the algorithm is 91% sure the image exists default is 70% without comparePercentage parameter  
    if bot:imageExists(calculatorRegion,"number9.png","[Calculator Bot]",true,0.9) do 
      bot:clickLastMatch()
+   end
+   ```
+### `getLastMatch()`
+Description:  
+  returns the last match after using imageExists function as a `Match` object
+  
+  Returns:
+   `Match` - a `Match` object
+   Example Usage:
+   ```
+   bot=Bot()
+
+   --first example
+   match=nil
+   if bot:imageExists("image.png","[Bot]",true) then
+    match=bot:getLastMatch()
+   end
+   --add offset value to the match
+   if match ~= nil then
+    match:setX(match:getX()+25)
+    bot:click(match)
    end
    ```
