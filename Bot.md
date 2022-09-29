@@ -495,8 +495,9 @@ Returns:
 Description:  
   returns the last match after using imageExists function as a `Match` object
   
-  Returns:
-   `Match` - a `Match` object
+  Returns:  
+   `Match` - a `Match` object  
+  
    Example Usage:
    ```
    bot=Bot()
