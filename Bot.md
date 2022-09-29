@@ -27,7 +27,7 @@
 [sleep(ms)](#sleepms)  
 [imageExists(imageName,currentFunction,isTextLog)](#imageexistsimagenamecurrentfunctionistextlog)  
 [imageExists(imageName,currentFunction,isTextLogs,comparePercentage)](#imageexistsimagenamecurrentfunctionistextlogscomparepercentage)  
-imageExists(region,imageName,currentFunction,isTextLog)  
+[imageExists(region,imageName,currentFunction,isTextLog)](#imageexistsregionimagenamecurrentfunctionistextlog)    
 imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)  
 getLastMatch()  
 findAll(region,imageName)  
@@ -428,6 +428,27 @@ Returns:
    bot=Bot()
    --make sure the algorithm is 91% sure the image exists default is 70% without comparePercentage parameter  
    if bot:imageExists("number9.png","[Calculator Bot]",true,0.9) do 
+     bot:clickLastMatch()
+   end
+   ```
+### `imageExists(region,imageName,currentFunction,isTextLog)`
+Description:  
+  detect image on a certain region of the screen,returns true if found or false if image is not found on a certain region of the screen
+  
+   Parameter:  
+   region - a `Region` object specifying a region on the screen(x,y,w,h) 
+   imageName - the name of the image with the .png extension e.g. "number9.png"  
+   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
+   Returns:  
+   true if the image is found on the region specified, false otherwise
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   calculatorRegion=Region(765,925,100,200)
+   if bot:imageExists(calculatorRegion,"number9.png","[Calculator Bot]",true) do
      bot:clickLastMatch()
    end
    ```
