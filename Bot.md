@@ -18,8 +18,8 @@
 [type(letters)](#typeletters)  
 [type(letters,msWaitEachLetter)](#typelettersmswaiteachletter)  
 [type(keyCode)](#typekeycode)  
-keyDown(keyCode)  
-keyUp(keyCode)  
+[keyDown(keyCode)](#keydownkeycode)  
+[keyUp(keyCode)](#keyupkeycode)  
 keyDown(letter)  
 keyUp(letter)  
 getScreenCenter()  
@@ -280,4 +280,40 @@ Description:
    for k,v in ipairs(broFrKeys) do
      bot:type(v)
    end
+   ```
+### `keyDown(keyCode)`
+Description:  
+  press and hold the keycode specified. Keycode can be any of the Key class fields e.g. Key.VK_W(w key)
+  
+   Parameter:  
+   keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL
+   Example Usage:
+   ```
+   --simulate CONTROL+S key
+   bot=Bot()
+   --hold CONTROL+S
+   bot:keyDown(Key.VK_CONTROL)
+   bot:keyDown(Key.VK_S)
+   bot:sleep(100)
+   --release CONTROL+S
+   bot:keyUp(Key.VK_CONTROL)
+   bot:keyUp(Key.VK_S)
+   ```
+### `keyUp(keyCode)`
+Description:  
+  release the keycode specified. Keycode can be any of the Key class fields e.g. Key.VK_W(w key)
+  
+   Parameter:  
+   keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL
+   Example Usage:
+   ```
+   --simulate CONTROL+S key
+   bot=Bot()
+   --hold CONTROL+S
+   bot:keyDown(Key.VK_CONTROL)
+   bot:keyDown(Key.VK_S)
+   bot:sleep(100)
+   --release CONTROL+S
+   bot:keyUp(Key.VK_CONTROL)
+   bot:keyUp(Key.VK_S)
    ```
