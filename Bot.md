@@ -404,7 +404,7 @@ Description:
   
   
    Returns:  
-   true if the image is found, false otherwise
+   `boolean` - true if the image is found, false otherwise
   
    Example Usage:  
    ```
@@ -428,7 +428,7 @@ Description:
   
    
 Returns:  
-   true if the image is found, false otherwise
+   `boolean` - true if the image is found, false otherwise
   
    Example Usage:  
    ```
@@ -453,7 +453,7 @@ Description:
   
   
    Returns:  
-   true if the image is found on the region specified, false otherwise
+   `boolean` - true if the image is found on the region specified, false otherwise
   
    Example Usage:  
    ```
@@ -480,7 +480,7 @@ Description:
   
    
 Returns:  
-   true if the image is found inside the region specified, false otherwise
+   `boolean` - true if the image is found inside the region specified, false otherwise
   
    Example Usage:  
    ```
