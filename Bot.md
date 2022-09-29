@@ -1,8 +1,8 @@
 # Constructor
-Bot()
+[Bot()](#bot)
 
 # Methods/Functions
-click(location)  
+[click(location)](#clicklocation)  
 click(region)  
 click(match)  
 click(location,msWait)  
@@ -35,8 +35,9 @@ getLastFind(i)
 setImagePath(path)  
 
 
-# `Bot()`  
-   -Use for initializing a bot object. The object and use the mouse and keyboard functions  
+### `Bot()`  
+   Description:
+   Use for initializing a bot object. It is use for controlling your mouse and keyboard and detects images on the screen
      
    Example:  
    ```
@@ -44,5 +45,20 @@ setImagePath(path)
    bot=Bot()
    bot:click(location)
    ```
+### `click(location)`
+   Description:click at a given x,y coordinates of the location object  
+
+   Parameter:  
+   -`Location` object
+   
+   Example Usage:
+   ```
+   location=Location(50,50)
+   bot=Bot()
+   bot:click(location)
+   ```
+  
+   
+    
  
  
