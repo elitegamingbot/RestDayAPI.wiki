@@ -260,10 +260,10 @@ Description:
    msWaitEachLetter - a number use for waiting for each letters
    Example Usage:
    ```
-   broFr="I am handsome"
-   slowTyping(broFr)
    function slowTyping(textToType)
     local bot=Bot()
     bot:type(textToType,500) --wait for 500ms each letter
    end
+   broFr="I am handsome"
+   slowTyping(broFr)
    ```
