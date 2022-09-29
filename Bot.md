@@ -28,7 +28,7 @@
 [imageExists(imageName,currentFunction,isTextLog)](#imageexistsimagenamecurrentfunctionistextlog)  
 [imageExists(imageName,currentFunction,isTextLogs,comparePercentage)](#imageexistsimagenamecurrentfunctionistextlogscomparepercentage)  
 [imageExists(region,imageName,currentFunction,isTextLog)](#imageexistsregionimagenamecurrentfunctionistextlog)    
-imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)  
+[imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)](#imageexistsregionimagenamecurrentfunctionistextlogcomparepercentage)  
 getLastMatch()  
 findAll(region,imageName)  
 getLastFind(i)  
@@ -460,6 +460,34 @@ Description:
    bot=Bot()
    calculatorRegion=Region(765,925,100,200)
    if bot:imageExists(calculatorRegion,"number9.png","[Calculator Bot]",true) do
+     bot:clickLastMatch()
+   end
+   ```
+### `imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)`
+Description:  
+  detect image on the region of the screen with certain compare percentage(e.g. 0.7). Comparing images on the screen returns a value of 0-1(e.g. 0.8,the algorithm is 80% sure the image exists on the screen) when the return value  is greater than the compare percentage the function returns true  
+  
+   Parameters:  
+   `region` - a `Region` object specifying a region on the screen(x,y,w,h)  
+  
+   `imageName` - the name of the image with the .png extension e.g. "number9.png"  
+  
+   `currentFunction` - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+  
+   `isTextLog` - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
+   `comparePercentage` - use against the percentage return after the algorithm compared the image. The value of this parameter can be 0.1 to 1.0
+  
+   
+Returns:  
+   true if the image is found inside the region specified, false otherwise
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   calculatorRegion=Region(825,765,100,200)
+   --make sure the algorithm is 91% sure the image exists default is 70% without comparePercentage parameter  
+   if bot:imageExists(calculatorRegion,"number9.png","[Calculator Bot]",true,0.9) do 
      bot:clickLastMatch()
    end
    ```
