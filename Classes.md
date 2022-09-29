@@ -1,5 +1,5 @@
 # Classes
-### Bot
+### [Bot](https://github.com/elitegamingbot/RestDayAPI/wiki/Bot)
 ### Location
 ### Match
 ### Preferences
