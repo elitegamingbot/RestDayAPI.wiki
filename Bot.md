@@ -35,5 +35,14 @@ getLastFind(i)
 setImagePath(path)  
 
 
-
+# `Bot()`  
+   -Use for initializing a bot object. The object and use the mouse and keyboard functions  
+     
+   Example:  
+   ```
+   location=Location(25,25)
+   bot=Bot()
+   bot:click(location)
+   ```
+ 
  
