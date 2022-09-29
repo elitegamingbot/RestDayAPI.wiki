@@ -17,7 +17,7 @@
 [mouseMove(location)](#mousemovelocation)    
 [type(letters)](#typeletters)  
 [type(letters,msWaitEachLetter)](#typelettersmswaiteachletter)  
-type(keyCode)  
+[type(keyCode)](#typekeycode)  
 keyDown(keyCode)  
 keyUp(keyCode)  
 keyDown(letter)  
@@ -266,4 +266,18 @@ Description:
    end
    broFr="I am handsome"
    slowTyping(broFr)
+   ```
+### `type(keyCode)`
+Description:  
+  type a keycode e.g. Key.VK_W(w key)
+  
+   Parameter:  
+   keyCode - any of the Key class virtual key e.g. Key.VK_W
+   Example Usage:
+   ```
+   broFrKeys={Key.VK_I,Key.VK_SPACE,Key.VK_A,Key.VK_M,Key.VK_SPACE,Key.VK_H,Key.VK_A,Key.VK_N,Key.VK_D,Key.VK_S,Key.VK_O,Key.VK_M,Key.VK_E}
+   bot=Bot()
+   for k,v in ipairs(broFrKeys) do
+     bot:type(v)
+   end
    ```
