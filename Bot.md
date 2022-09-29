@@ -50,7 +50,7 @@ setImagePath(path)
 click left mouse at a given x,y coordinates of the location object  
 
    Parameter:  
-   location - a `Location` object
+   `location` - a `Location` object
    
    Example Usage:
    ```
@@ -64,7 +64,7 @@ click left mouse at a given x,y coordinates of the location object
    click left mouse at a given x,y coordinates of the region object
 
    Parameter:  
-   region -a `Region` object
+   `region` -a `Region` object
    
    Example Usage:
    ```
@@ -78,7 +78,7 @@ click left mouse at a given x,y coordinates of the location object
 click left mouse at a given x,y coordinates of the match object
 
    Parameter:  
-   match - a `Match` object
+   `match` - a `Match` object
    
    Example Usage:
    ```
@@ -92,8 +92,8 @@ click left mouse at a given x,y coordinates of the match object
 click left mouse at a given x,y coordinates of the location object then wait according to the given milliseconds wait
 
    Parameter:  
-   location -a `Location` object  
-   msWait -a number use for waiting after clicking the location e.g. 1000 for 1 second  
+   `location` -a `Location` object  
+   `msWait` -a number use for waiting after clicking the location e.g. 1000 for 1 second  
   
    Example Usage:
    ```
@@ -126,7 +126,7 @@ Description:
   right click at a given x,y coordinates of the location object  
   
    Parameter:  
-   location - a `Location` object
+   `location` - a `Location` object
    
    Example Usage:
    ```
@@ -139,7 +139,7 @@ Description:
   right click at a given x,y coordinates of the region object  
   
    Parameter:  
-   region - a `Region` object
+   `region` - a `Region` object
    
    Example Usage:
    ```
@@ -152,7 +152,7 @@ Description:
   right click at a given x,y coordinates of the match object  
   
    Parameter:  
-   match - a `Match` object
+   `match` - a `Match` object
    
    Example Usage:
    ```
@@ -165,8 +165,8 @@ Description:
 right click at a given x,y coordinates of the location object then wait according to the given milliseconds wait
 
    Parameter:  
-   location -a `Location` object  
-   msWait -a number use for waiting after clicking the location e.g. 1000 for 1 second  
+   `location` -a `Location` object  
+   `msWait` -a number use for waiting after clicking the location e.g. 1000 for 1 second  
   
    Example Usage:
    ```
@@ -198,7 +198,7 @@ Description:
   press and hold mouse button(left,right or middle)
   
    Parameter:  
-   button - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
+   `button` - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
    
    Example Usage:
    ```
@@ -214,7 +214,7 @@ Description:
   release a mouse button(left,right or middle)
   
    Parameter:  
-   button - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
+   `button` - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
    
    Example Usage:
    ```
@@ -230,7 +230,7 @@ Description:
   move the mouse to a given x,y coordinates of the location object
   
    Parameter:  
-   location - a `Location` object
+   `location` - a `Location` object
    
    Example Usage:
    ```
@@ -243,7 +243,7 @@ Description:
   type a keyboard key/s
   
    Parameter:  
-   letters - the letters you want to type e.g. "I am handsome"
+   `letters` - the letters you want to type e.g. "I am handsome"
    
    Example Usage:
    ```
@@ -256,8 +256,8 @@ Description:
   type a keyboard key/s(wait for a given ms each letter)
   
    Parameter:  
-   letters - the letters you want to type e.g. "I am handsome"
-   msWaitEachLetter - a number use for waiting for each letters
+   `letters` - the letters you want to type e.g. "I am handsome"
+   `msWaitEachLetter` - a number use for waiting for each letters
   
    Example Usage:
    ```
@@ -273,7 +273,7 @@ Description:
   type a keycode e.g. Key.VK_W(w key)
   
    Parameter:  
-   keyCode - any of the Key class virtual key e.g. Key.VK_W  
+   `keyCode` - any of the Key class virtual key e.g. Key.VK_W  
   
    Example Usage:
    ```
@@ -289,7 +289,7 @@ Description:
   press and hold the keycode specified. Keycode can be any of the Key class fields e.g. Key.VK_W(w key)
   
    Parameter:  
-   keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL  
+   `keyCode` - any of the Key class virtual key e.g. Key.VK_CONTROL  
   
    Example Usage:
    ```
@@ -308,7 +308,7 @@ Description:
   release the keycode specified. Keycode can be any of the Key class fields e.g. Key.VK_W(w key)
   
    Parameter:  
-   keyCode - any of the Key class virtual key e.g. Key.VK_CONTROL  
+   `keyCode` - any of the Key class virtual key e.g. Key.VK_CONTROL  
   
    Example Usage:
    ```
@@ -327,7 +327,7 @@ Description:
   press and hold the letter specified([a-z])
   
    Parameter:  
-   letter - one letter e.g. 'a' or 'b'  
+   `letter` - one letter e.g. 'a' or 'b'  
   
    Example Usage:
    ```
@@ -342,7 +342,7 @@ Description:
   release the letter specified([a-z])
   
    Parameter:  
-   letter - one letter e.g. 'a' or 'b'  
+   `letter` - one letter e.g. 'a' or 'b'  
   
    Example Usage:
    ```
@@ -381,7 +381,7 @@ Description:
   wait for a certain milliseconds given by the parameter
   
    Parameter:  
-   ms-milliseconds to wait  
+   `ms`-milliseconds to wait  
   
    Example Usage:  
    ```
@@ -395,10 +395,13 @@ Description:
 Description:  
   detect image on the whole screen and returns true if found or false if image is not found on the whole screen
   
-   Parameter:  
-   imageName - the name of the image with the .png extension e.g. "number9.png"  
-   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
-   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+   Parameters:  
+   `imageName` - the name of the image with the .png extension e.g. "number9.png"  
+  
+   `currentFunction` - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+  
+   `isTextLog` - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
   
    Returns:  
    true if the image is found, false otherwise
@@ -414,11 +417,15 @@ Description:
 Description:  
   detect image on the whole screen with certain compare percentage(e.g. 0.7). Comparing images on the screen returns a value of 0-1(e.g. 0.8,the algorithm is 80% sure the image exists on the screen) when the return value  is greater than the compare percentage the function returns true  
   
-   Parameter:  
-   imageName - the name of the image with the .png extension e.g. "number9.png"  
-   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
-   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
-   comparePercentage - use against the percentage return after the algorithm compared the image. The value of this parameter can be 0.1 to 1.0
+   Parameters:  
+   `imageName` - the name of the image with the .png extension e.g. "number9.png"  
+  
+   `currentFunction` - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+  
+   `isTextLog` - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
+   `comparePercentage` - use against the percentage return after the algorithm compared the image. The value of this parameter can be 0.1 to 1.0
+  
    
 Returns:  
    true if the image is found, false otherwise
@@ -435,11 +442,15 @@ Returns:
 Description:  
   detect image on a certain region of the screen,returns true if found or false if image is not found on a certain region of the screen
   
-   Parameter:  
-   region - a `Region` object specifying a region on the screen(x,y,w,h) 
-   imageName - the name of the image with the .png extension e.g. "number9.png"  
-   currentFunction - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
-   isTextLog - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+   Parameters:  
+   `region` - a `Region` object specifying a region on the screen(x,y,w,h)  
+  
+   `imageName` - the name of the image with the .png extension e.g. "number9.png"  
+  
+   `currentFunction` - any string you like as a title of the currently executing bot e.g. "[Photoshop Bot]"  
+  
+   `isTextLog` - when true display "[Photoshop Bot]detecting:number9.png" on the logs else does not display anything on the logs  
+  
   
    Returns:  
    true if the image is found on the region specified, false otherwise
