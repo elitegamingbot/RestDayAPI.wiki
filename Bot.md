@@ -22,8 +22,8 @@
 [keyUp(keyCode)](#keyupkeycode)  
 [keyDown(letter)](#keydownletter)  
 [keyUp(letter)](#keyupletter)   
-getScreenCenter()  
-sleep()  
+[getScreenCenter()](#getscreencenter)  
+[sleep()](#sleep)  
 sleep(ms)  
 imageExists(imageName,currentFunction,isTextLog)  
 imageExists(imageName,currentFunction,isTextLogs,comparePercentage)  
@@ -323,7 +323,7 @@ Description:
   press and hold the letter specified([a-z])
   
    Parameter:  
-   letter - one letter e.g. 'a' or 'b'
+   letter - one letter e.g. 'a' or 'b'  
    Example Usage:
    ```
    bot=Bot()
@@ -337,7 +337,7 @@ Description:
   release the letter specified([a-z])
   
    Parameter:  
-   letter - one letter e.g. 'a' or 'b'
+   letter - one letter e.g. 'a' or 'b'  
    Example Usage:
    ```
    bot=Bot()
@@ -345,4 +345,28 @@ Description:
    bot:keyUp("a")
    bot:keyDown("b")
    bot:keyUp("b")
+   ```
+### `getScreenCenter()`
+Description:  
+  return a location that is the center of the screen
+  
+   Returns:  
+   `Location` - the coordinates of this object is the center of the screen(x,y) 
+   Example Usage:
+   ```
+   bot=Bot()
+   screenCenter=bot:getScreenCenter()
+   bot:click(screenCenter)
+   ```
+### `sleep()`
+Description:  
+  wait for 3 seconds
+  
+   Example Usage:
+   ```
+   bot=Bot()
+   screenCenter=bot:getScreenCenter()
+   bot:click(screenCenter)
+   bot:sleep()
+   bot:type("I'm handsome me boy its true")
    ```
