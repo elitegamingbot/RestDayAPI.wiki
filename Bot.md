@@ -12,11 +12,11 @@
 [rightClick(match)](#rightclickmatch)  
 [rightClick(location,msWait)](#rightclicklocationmswait)  
 [rightClickLastMatch()](#rightclicklastmatch)  
-mouseUp(button)  
-mouseDown(button)  
-mouseMove(location)  
-type(letters)  
-type(letters,msWaitEachLetters)  
+[mouseDown(button)](#mousedownbutton)    
+[mouseUp(button)](#mouseupbutton)  
+[mouseMove(location)](#mousemovelocation)    
+[type(letters)](#typeletters)  
+[type(letters,msWaitEachLetter)](#typelettersmswaiteachletter)  
 type(keyCode)  
 keyDown(keyCode)  
 keyUp(keyCode)  
@@ -191,5 +191,79 @@ right click at a given x,y coordinates of the location object then wait accordin
    region=Region(25,25,50,75)
    if bot:imageExists(region."image.png","[Bot]",true) then
      bot:rightClickLastMatch()
+   end
+   ```
+### `mouseDown(button)`
+Description:  
+  press and hold mouse button(left,right or middle)
+  
+   Parameter:  
+   button - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
+   
+   Example Usage:
+   ```
+   closeButton=Location(800,900)
+   bot=Bot()
+   bot:mouseMove(closeButton)
+   bot:mouseDown(Button.LEFT)
+   sleep(100)
+   bot:mouseUp(Button.LEFT)
+   ```
+### `mouseUp(button)`
+Description:  
+  release a mouse button(left,right or middle)
+  
+   Parameter:  
+   button - any of the `Button.LEFT`, `Button.RIGHT`, `Button.MIDDLE`
+   
+   Example Usage:
+   ```
+   closeButton=Location(800,900)
+   bot=Bot()
+   bot:mouseMove(closeButton)
+   bot:mouseDown(Button.LEFT)
+   sleep(100)
+   bot:mouseUp(Button.LEFT)
+   ```
+### `mouseMove(location)`
+Description:  
+  move the mouse to a given x,y coordinates of the location object
+  
+   Parameter:  
+   location - a `Location` object
+   
+   Example Usage:
+   ```
+   closeButton=Location(800,900)
+   bot=Bot()
+   bot:mouseMove(closeButton)
+   ```
+### `type(letters)`
+Description:  
+  type a keyboard key/s
+  
+   Parameter:  
+   letters - the letters you want to type e.g. "I am handsome"
+   
+   Example Usage:
+   ```
+   broFr="I am handsome"
+   bot=Bot()
+   bot:type(broFr)
+   ```
+### `type(letters,msWaitEachLetter)`
+Description:  
+  type a keyboard key/s(wait for a given ms each letter)
+  
+   Parameter:  
+   letters - the letters you want to type e.g. "I am handsome"
+   msWaitEachLetter - a number use for waiting for each letters
+   Example Usage:
+   ```
+   broFr="I am handsome"
+   slowTyping(broFr)
+   function slowTyping(textToType)
+    local bot=Bot()
+    bot:type(textToType,500) --wait for 500ms each letter
    end
    ```
