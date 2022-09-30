@@ -3,6 +3,6 @@
 ### [Location](https://github.com/elitegamingbot/RestDayAPI/wiki/Location)
 ### Match
 ### Preferences
-### Region
+### [Region](https://github.com/elitegamingbot/RestDayAPI/wiki/Region)
 ### Button
 ### Key
