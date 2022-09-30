@@ -10,6 +10,7 @@
 [getY()](#gety)  
 [getW()](#getw)  
 [getH()](#geth)  
+[toRegion()](#toregion)  
 
 ### `Match(x,y,w,h)`  
    Description:  
@@ -151,4 +152,19 @@
    match=Match(25,50,151,120)
    bot=Bot()
    print(match:getH()) -- prints 120
+   ```
+### `toRegion()`  
+   Description:  
+   returns new `Region` object
+  
+   Return:  
+   `Region` - a region object
+     
+   Example Usage:  
+   ```
+   match=Match(25,50,151,120)
+   bot=Bot()
+   if bot:imageExists(match:toRegion(),"abcde.png","[Bot]",true) do
+    bot:clickLastMatch()
+   end
    ```
