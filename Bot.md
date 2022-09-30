@@ -560,7 +560,7 @@ Description:
   set the image path using the current directory + the path parameter. For example the bot is at "C:/Documents/", calling this function with `setImagePath("lua/bot_images/")` sets the absolute image path as "C:/Documents/lua/bot_images/".
   
    Parameters:  
-   `path` - a string as a path of the image  
+   `path` - a string as the path of the image folder
   
    Example Usage:  
    ```
