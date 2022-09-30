@@ -94,7 +94,7 @@
      
    Example Usage:  
    ```
-   region=Region(25,25)
+   region=Region(25,25,124,124)
    bot=Bot()
    print(region:getX()) -- prints 25
    ```
@@ -107,7 +107,7 @@
      
    Example Usage:  
    ```
-   region=Region(25,50)
+   region=Region(25,50,124,124)
    bot=Bot()
    print(region:getY()) -- prints 50
    ```
