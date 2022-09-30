@@ -1,6 +1,6 @@
 # Classes
 ### [Bot](https://github.com/elitegamingbot/RestDayAPI/wiki/Bot)
-### Location
+### [Location](https://github.com/elitegamingbot/RestDayAPI/wiki/Location)
 ### Match
 ### Preferences
 ### Region
