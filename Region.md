@@ -1,5 +1,5 @@
 # Constructor
-[Region(x,y)](#locationxy)
+[Region(x,y,w,h)](#locationxy)
 
 # Methods/Functions  
 [setX(x)](#setxx)  
