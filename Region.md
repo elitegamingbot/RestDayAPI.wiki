@@ -4,8 +4,12 @@
 # Methods/Functions  
 [setX(x)](#setxx)  
 [setY(y)](#setyy)  
+[setW(w)](#setww)  
+[setH(h)](#sethh)  
 [getX()](#getx)  
 [getY()](#gety)  
+[getW()](#getw)  
+[getH()](#geth)  
 
 ### `Region(x,y,w,h)`  
    Description:  
@@ -53,6 +57,34 @@
    region:setY(region:getY()+25) -- add 25 to y coordinate
    bot:click(region) -- click at 25,50
    ```
+### `setW(w)`  
+   Description:  
+   set the w field of the region object
+  
+   Parameter:  
+   `w` - width of the region object
+     
+   Example Usage:  
+   ```
+   region=Region(25,25,133,132)
+   bot=Bot()
+   region:setW(144) -- 25,25,144,132
+   bot:click(region) -- click at 25,25
+   ```
+### `setH(h)`  
+   Description:  
+   set the h field of the region object
+  
+   Parameter:  
+   `h` - height of the region object
+     
+   Example Usage:  
+   ```
+   region=Region(25,25,133,132)
+   bot=Bot()
+   region:setH(144) -- 25,25,133,144
+   bot:click(region) -- click at 25,25
+   ```
 ### `getX()`  
    Description:  
    return the x field of the region object
@@ -78,4 +110,30 @@
    region=Region(25,50)
    bot=Bot()
    print(region:getY()) -- prints 50
+   ```
+### `getW()`  
+   Description:  
+   return the w field of the region object
+  
+   Return:  
+   `number` - width of the region object 
+     
+   Example Usage:  
+   ```
+   region=Region(25,50,133,525)
+   bot=Bot()
+   print(region:getW()) -- prints 133
+   ```
+### `getH()`  
+   Description:  
+   return the h field of the region object
+  
+   Return:  
+   `number` - height of the region object 
+     
+   Example Usage:  
+   ```
+   region=Region(25,50,151,120)
+   bot=Bot()
+   print(region:getH()) -- prints 120
    ```
