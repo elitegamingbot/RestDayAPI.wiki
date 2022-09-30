@@ -1,5 +1,5 @@
 # Fields  
-For complete virtual key refer to this [link](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
+For complete virtual keys refer to this [link](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html)
 
 
 ### `Key.VK_`  
