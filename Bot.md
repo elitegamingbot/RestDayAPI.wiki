@@ -30,9 +30,9 @@
 [imageExists(region,imageName,currentFunction,isTextLog)](#imageexistsregionimagenamecurrentfunctionistextlog)    
 [imageExists(region,imageName,currentFunction,isTextLog,comparePercentage)](#imageexistsregionimagenamecurrentfunctionistextlogcomparepercentage)  
 [getLastMatch()](#getlastmatch)    
-findAll(region,imageName)  
-getLastFind(i)  
-setImagePath(path)  
+[findAll(region,imageName)](#findallregionimagename)  
+[getLastFind(i)](#getlastfindi)  
+[setImagePath(path)](#setimagepathpath)  
 
 
 ### `Bot()`  
@@ -510,4 +510,60 @@ Description:
     match:setX(match:getX()+25)
     bot:click(match)
    end
+   ```
+### `findAll(region,imageName)`
+Description:  
+  detect all occurences of an image in a region, it returns the number of matches as a number
+  
+   Parameters:  
+   `region` - a `Region` object specifying a region on the screen(x,y,w,h)  
+  
+   `imageName` - the name of the image with the .png extension e.g. "number9.png"  
+  
+   
+Returns:  
+   `number` - returns the number of matches found as an int
+  
+   Example Usage:  
+   ```
+   detectedMatches=0
+   region=Region(25,25,150,150)
+   while detectedMatches<=0 do
+    detectedMatches=findAll(region,"image.png")
+   end
+   ```
+### `getLastFind(i)`
+Description:  
+  when using findAll it create a table of location objects, you can use this function to get the location at index `i`, remember that lua starts in index 1 instead of 0
+  
+   Parameters:  
+   `i` - index of the table created by the `findAll` function, remember that lua starts in index 1 instead of 0
+  
+   
+Returns:  
+   `Location` - a `Location` object
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   detectedMatches=0
+   region=Region(25,25,150,150)
+   while detectedMatches<=0 do
+    detectedMatches=bot:findAll(region,"image.png")
+   end
+   for i=1,detectedMatches do
+     bot:click(bot:getLastFind(i))
+   end
+   ```
+### `setImagePath(path)`
+Description:  
+  set the image path using the current directory + the path parameter. For example the bot is at "C:/Documents/", calling this function with `setImagePath("lua/bot_images/")` sets the absolute image path as "C:/Documents/lua/bot_images/".
+  
+   Parameters:  
+   `path` - a string as a path of the image  
+  
+   Example Usage:  
+   ```
+   bot=Bot()
+   bot:setImagePath("lua/bot_images/") -- sets the image path as current path + the parameter of this function
    ```
