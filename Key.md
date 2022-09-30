@@ -4,7 +4,7 @@ For complete virtual key refer to this [link](https://docs.oracle.com/javase/7/d
 
 ### `Key.VK_`  
    Description:  
-   Use in bot:keyDown(keyCode), bot:keyUp(keyCode) bot:type(keyCode) as a parameter  
+   Use in `bot:keyDown(keyCode)`, `bot:keyUp(keyCode)` `bot:type(keyCode)` as a parameter  
      
    Example Usage:  
    ```
