@@ -4,7 +4,7 @@
 
 ### `Button.LEFT`  
    Description:  
-   Use in bot:mouseUp() or bot:mouseDown() as a parameter  
+   Use in `bot:mouseUp(button)` or `bot:mouseDown(button)` as a parameter  
      
    Example Usage:  
    ```
@@ -14,7 +14,7 @@
    ```
 ### `Button.RIGHT`  
    Description:  
-   Use in bot:mouseUp() or bot:mouseDown() as a parameter  
+   Use in `bot:mouseUp(button)` or `bot:mouseDown(button)` as a parameter  
    
    Example Usage:  
    ```
